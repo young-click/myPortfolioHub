@@ -47,6 +47,7 @@ function getGenAIClient(): GoogleGenerativeAI {
 	return new GoogleGenerativeAI(apiKey);
 }
 
+
 async function createEmbeddingsForChunks(
 	genAI: GoogleGenerativeAI,
 	textChunks: string[],

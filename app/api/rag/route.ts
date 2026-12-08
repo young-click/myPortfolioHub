@@ -10,9 +10,7 @@ import {
 const MAX_FILE_SIZE_BYTES = 20 * 1024 * 1024; // 20 MB
 const EMBEDDING_BATCH_SIZE = 100;
 const EMBEDDING_MODELS = [
-	"gemini-embedding-001",
-	"gemini-embedding-2",
-	"text-embedding-004",
+	"gemini-embedding-001"
 ] as const;
 
 interface RagGlobalStore {
